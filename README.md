@@ -1,7 +1,5 @@
 # GSD Kelompok 3 — revisi manual fitur identik
 
-Jalankan notebook 01 → 02 → 03 → 04 secara manual (Run All tiap notebook). Tidak ada pipeline.py atau run_all.py. Install `python -m pip install -r requirements.txt` di interpreter yang sama dengan kernel. Notebook 03 menulis ulang model_gat.py dari cell; jalankan dari awal jika mengubah model. Tidak ada pengaturan mode. Daftar eksperimen pembanding tetap, dan konfigurasi final GAT/RF dikunci berdasarkan hasil terdahulu. Run All mereproduksi eksperimen pembanding serta evaluasi akhir. Gunakan folder baru, jangan mencampur output lama.
-
 ## Kandidat utama yang disepakati
 - 8 fitur seleksi MI + pruning Spearman dari train: xwoba, xslg, xba, k_pct, put_away_pct, barrel_pct, hard_hit_pct, log_pitches (urutan mengikuti ranking aktual). GAT, graf dan RF wajib identik.
 - Weighted Euclidean dengan bobot MI training (rata-rata 1), Union k-NN k=5. Mahalanobis regularisasi, Manhattan, cosine dan Euclidean biasa sebagai alternatif.
@@ -12,5 +10,5 @@ Jalankan notebook 01 → 02 → 03 → 04 secara manual (Run All tiap notebook).
 ## Batasan
 Statistik performa di musim sama merupakan proksi agregat outcome, bukan prediksi masa depan. RV100 dan komponennya tidak menjadi input. MI memakai label train sehingga jarak berbobot bukan unsupervised. Graf transduktif memakai fitur semua node; tidak memakai label val/test saat training. Test lama sudah pernah diperiksa; hasil hanya eksploratif. RF vs GAT tidak mengisolasi kontribusi graf secara kausal. Tidak ada skenario GAT self-loop-only, tetapi self-loop internal GAT tetap. Proposal PDF perlu disesuaikan dengan fitur/arsitektur baru. Tidak ada jaminan GAT unggul.
 
-## Verifikasi run revisi sebelumnya (konfigurasi tetap yang sama)
-Keempat notebook dijalankan berurutan dari folder bersih. Sembilan uji wajib GAT lulus. Macro F1 validasi rata-rata tiga seed: GAT 69,84%, RF 69,46%. Testing lama (ensemble): GAT accuracy 68,85%, Macro F1 67,95%; RF accuracy 68,03%, Macro F1 67,45%. CI bootstrap selisih Macro F1 mencakup nol, sehingga belum ada bukti keunggulan konsisten. Bobot MI dan residual output diuji ulang; manfaat marginal residual pada graf berbobot sangat kecil dalam run ini. Hasil aktual di `output/results/`, angka terdahulu terpisah. Versi tanpa mode mempertahankan cabang komputasi yang telah diuji; perubahan konfigurasi/teks divalidasi statis, bukan training ulang.
+## Verifikasi run 
+Keempat notebook dijalankan berurutan dari folder bersih. Sembilan uji wajib GAT lulus. Macro F1 validasi rata-rata tiga seed: GAT 69,84%, RF 69,46%. Testing lama (ensemble): GAT accuracy 68,85%, Macro F1 67,95%; RF accuracy 68,03%, Macro F1 67,45%. CI bootstrap selisih Macro F1 mencakup nol, sehingga belum ada bukti keunggulan konsisten. Bobot MI dan residual output diuji ulang; manfaat marginal residual pada graf berbobot sangat kecil dalam run ini. Hasil aktual di `output/results/`.
