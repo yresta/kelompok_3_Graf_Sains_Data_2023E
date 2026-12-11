@@ -1,4 +1,4 @@
-# GSD Kelompok 3 — revisi manual fitur identik
+# GSD Kelompok 3
 
 ## Kandidat utama yang disepakati
 - 8 fitur seleksi MI + pruning Spearman dari train: xwoba, xslg, xba, k_pct, put_away_pct, barrel_pct, hard_hit_pct, log_pitches (urutan mengikuti ranking aktual). GAT, graf dan RF wajib identik.
