@@ -1,0 +1,11 @@
+{
+  "shape dan finite": true,
+  "alpha 1": true,
+  "alpha 2": true,
+  "4 lokalitas": true,
+  "5 permutasi": true,
+  "gradien finite": true,
+  "overfit sintetis": true,
+  "rumus dense": true,
+  "residual output": true
+}

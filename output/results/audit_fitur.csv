@@ -1,0 +1,41 @@
+fitur,missing,n_unique_train,dipakai_kandidat,alasan
+avg_speed,0,2495,True,kandidat lengkap
+avg_spin,0,2495,True,kandidat lengkap
+break_x,0,2495,True,kandidat lengkap
+break_z,0,2494,True,kandidat lengkap
+n_pitch_types,0,8,True,kandidat lengkap
+dom_usage,0,499,True,kandidat lengkap
+whiff_pct,0,2494,True,kandidat lengkap
+k_pct,0,2487,True,kandidat lengkap
+put_away_pct,0,2492,True,kandidat lengkap
+xba,0,2490,True,kandidat lengkap
+xslg,0,2492,True,kandidat lengkap
+xwoba,0,2492,True,kandidat lengkap
+hard_hit_pct,0,2490,True,kandidat lengkap
+exit_velocity_avg,0,2487,True,kandidat lengkap
+barrel_pct,0,2476,True,kandidat lengkap
+release_x,0,2495,True,kandidat lengkap
+release_z,0,2495,True,kandidat lengkap
+log_pitches,0,1353,True,kandidat lengkap
+left_hand,0,2,True,kandidat lengkap
+usage_entropy,0,2494,True,kandidat lengkap
+speed_sd,0,2495,True,kandidat lengkap
+spin_sd,0,2495,True,kandidat lengkap
+break_x_sd,0,2495,True,kandidat lengkap
+break_z_sd,0,2495,True,kandidat lengkap
+launch_angle_avg,0,2493,True,kandidat lengkap
+usage_ff,0,2303,True,kandidat lengkap
+usage_si,0,1617,True,kandidat lengkap
+usage_fc,0,915,True,kandidat lengkap
+usage_sl,0,1763,True,kandidat lengkap
+usage_st,0,723,True,kandidat lengkap
+usage_sv,0,66,True,kandidat lengkap
+usage_cu,0,1342,True,kandidat lengkap
+usage_ch,0,1693,True,kandidat lengkap
+usage_fs,0,328,True,kandidat lengkap
+usage_fo,0,6,True,kandidat lengkap
+usage_kn,0,1,False,konstan pada train
+usage_sc,0,5,True,kandidat lengkap
+arm_angle,2073,396,False,tidak lengkap pada cohort
+break_x_vs_similar,776,1950,False,tidak lengkap pada cohort
+break_z_vs_similar,776,1950,False,tidak lengkap pada cohort

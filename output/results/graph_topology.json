@@ -1,0 +1,10 @@
+{
+  "nodes": 3655,
+  "undirected_edges": 13242,
+  "density": 0.0019830225594648443,
+  "components": 1,
+  "largest_component": 3655,
+  "average_clustering": 0.25090886661753153,
+  "assortativity": 0.05143715578163149,
+  "approx_diameter_largest": 20
+}

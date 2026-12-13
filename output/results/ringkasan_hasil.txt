@@ -1,0 +1,1 @@
+Konfigurasi tetap. GAT Macro F1 0.6795, RF ensemble 0.6745, selisih +0.0050. GAT lebih tinggi secara deskriptif. CI bootstrap mencakup nol; keunggulan belum meyakinkan. Tidak membuktikan kontribusi graf secara kausal. Klasifikasi retrospektif, bukan prediksi masa depan.

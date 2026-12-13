@@ -1,0 +1,32 @@
+{
+  "features": [
+    "xwoba",
+    "xslg",
+    "xba",
+    "k_pct",
+    "put_away_pct",
+    "barrel_pct",
+    "hard_hit_pct",
+    "log_pitches"
+  ],
+  "graph_id": "seleksi8__k5__weighted_euclidean__union",
+  "config": {
+    "dim_hidden": 8,
+    "jumlah_head": 4,
+    "head_keluaran": 1,
+    "dropout": 0.2,
+    "dropout_input": 0.2,
+    "dropout_attention": 0.05,
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "maks_epoch": 90,
+    "patience": 20,
+    "residual_output": true
+  },
+  "info": {
+    "epoch_terbaik": 40,
+    "epoch_berhenti": 60,
+    "f1_val_terbaik": 0.707305000853388,
+    "detik": 1.92000412940979
+  }
+}

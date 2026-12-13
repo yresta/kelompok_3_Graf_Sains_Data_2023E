@@ -1,0 +1,75 @@
+{
+  "node_group": "seleksi8",
+  "features": [
+    "xwoba",
+    "xslg",
+    "xba",
+    "k_pct",
+    "put_away_pct",
+    "barrel_pct",
+    "hard_hit_pct",
+    "log_pitches"
+  ],
+  "graph_id": "seleksi8__k5__weighted_euclidean__union",
+  "graph_features": [
+    "xwoba",
+    "xslg",
+    "xba",
+    "k_pct",
+    "put_away_pct",
+    "barrel_pct",
+    "hard_hit_pct",
+    "log_pitches"
+  ],
+  "rf_features": [
+    "xwoba",
+    "xslg",
+    "xba",
+    "k_pct",
+    "put_away_pct",
+    "barrel_pct",
+    "hard_hit_pct",
+    "log_pitches"
+  ],
+  "config": {
+    "dim_hidden": 8,
+    "jumlah_head": 4,
+    "head_keluaran": 1,
+    "dropout": 0.2,
+    "dropout_input": 0.2,
+    "dropout_attention": 0.05,
+    "lr": 0.005,
+    "weight_decay": 0.0005,
+    "maks_epoch": 90,
+    "patience": 20,
+    "residual_output": true
+  },
+  "final_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "rf_params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 8,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 4,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 250,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "selection_policy": "fixed candidate from previous exploration; current validation comparisons reported separately",
+  "scope": "retrospektif; test lama eksploratif"
+}
