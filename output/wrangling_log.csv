@@ -1,0 +1,6 @@
+tahap,baris,pitcher_unik
+Data mentah (wide),5716,1866
+Filter musim,4882,1700
+Minimal 200 pitch,3655,1323
+Unik pitcher-musim,3655,1323
+Cohort dasar tanpa nilai kosong,3655,1323

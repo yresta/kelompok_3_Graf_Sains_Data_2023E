@@ -1,0 +1,23 @@
+{
+  "group": "seleksi8",
+  "features": [
+    "xwoba",
+    "xslg",
+    "xba",
+    "k_pct",
+    "put_away_pct",
+    "barrel_pct",
+    "hard_hit_pct",
+    "log_pitches"
+  ],
+  "weights": {
+    "xwoba": 2.2366023240898953,
+    "xslg": 1.7777958847048025,
+    "xba": 1.3031818200577645,
+    "k_pct": 0.7146466625837284,
+    "put_away_pct": 0.6579554406992528,
+    "barrel_pct": 0.6051736425390113,
+    "hard_hit_pct": 0.36993554243031773,
+    "log_pitches": 0.3347086828952276
+  }
+}
